@@ -97,8 +97,6 @@ public class VentanaEditarAlumno extends javax.swing.JFrame {
 
         jLabel3.setText("Edad");
 
-        jButton4.setBackground(new java.awt.Color(153, 153, 153));
-        jButton4.setForeground(new java.awt.Color(255, 255, 255));
         jButton4.setText("editar");
         jButton4.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
